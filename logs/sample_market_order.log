@@ -1,0 +1,3 @@
+2026-04-21 09:52:10,112 | INFO | BinanceFuturesClient | API request | method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1776765130112, 'recvWindow': 5000, 'signature': 'a3f4...'}
+2026-04-21 09:52:10,439 | INFO | BinanceFuturesClient | API response | status=200 body={"clientOrderId":"abc123","cumQuote":"67.71","executedQty":"0.001","orderId":123456789,"avgPrice":"67710.00","origQty":"0.001","price":"0","reduceOnly":false,"side":"BUY","status":"FILLED","symbol":"BTCUSDT","timeInForce":"GTC","type":"MARKET","updateTime":1776765130438}
+2026-04-21 09:52:10,440 | INFO | CLI | Order command completed successfully

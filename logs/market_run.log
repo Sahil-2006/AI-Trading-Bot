@@ -1,0 +1,26 @@
+2026-04-21 16:48:12,151 | INFO | BinanceFuturesClient | API request | method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1776779292150, 'recvWindow': 5000, 'signature': '6064d9d98c0a4273f1b470f4e1236aa77e49a763f9038f46d7b4136bc8edf9a0'}
+2026-04-21 16:48:12,579 | INFO | BinanceFuturesClient | API response | status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-04-21 16:48:12,580 | ERROR | CLI | Binance API returned an error
+Traceback (most recent call last):
+  File "D:\AI Trading Bot\trading_bot\cli.py", line 137, in main
+    response = place_order(
+        client=client,
+        request=request,
+        dry_run=args.dry_run,
+    )
+  File "D:\AI Trading Bot\trading_bot\bot\orders.py", line 62, in place_order
+    return client.place_order(payload)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\AI Trading Bot\trading_bot\bot\client.py", line 101, in place_order
+    return self._request(
+           ~~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<2 lines>...
+        signed=True,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "D:\AI Trading Bot\trading_bot\bot\client.py", line 96, in _request
+    raise ApiError(f"Binance API error {code}: {message}")
+bot.exceptions.ApiError: Binance API error -2014: API-key format invalid.

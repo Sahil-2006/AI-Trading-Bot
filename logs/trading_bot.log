@@ -1,0 +1,8 @@
+2026-04-21 16:40:26,334 | INFO | OrderService | Dry-run order payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT'}
+2026-04-21 16:40:26,335 | INFO | CLI | Order command completed successfully
+2026-04-21 16:41:02,402 | INFO | OrderService | Dry-run order payload: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'price': '90000', 'timeInForce': 'GTC'}
+2026-04-21 16:41:02,403 | INFO | CLI | Order command completed successfully
+2026-04-21 16:47:37,971 | INFO | OrderService | Dry-run order payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT'}
+2026-04-21 16:47:37,972 | INFO | CLI | Order command completed successfully
+2026-04-21 16:47:48,232 | INFO | OrderService | Dry-run order payload: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'price': '90000', 'timeInForce': 'GTC'}
+2026-04-21 16:47:48,233 | INFO | CLI | Order command completed successfully

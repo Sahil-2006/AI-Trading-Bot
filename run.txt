@@ -1,0 +1,23 @@
+Run Commands (PowerShell)
+
+1) Go to project folder
+Set-Location "d:\AI Trading Bot\trading_bot"
+
+2) Install dependencies
+C:/Users/sahil/AppData/Local/Python/pythoncore-3.14-64/python.exe -m pip install -r requirements.txt
+
+3) Dry-run MARKET order
+C:/Users/sahil/AppData/Local/Python/pythoncore-3.14-64/python.exe cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001 --dry-run
+
+4) Dry-run LIMIT order
+C:/Users/sahil/AppData/Local/Python/pythoncore-3.14-64/python.exe cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 90000 --dry-run
+
+5) Live Testnet (set keys first)
+$env:BINANCE_API_KEY="your_testnet_key"
+$env:BINANCE_API_SECRET="your_testnet_secret"
+
+6) Live MARKET order
+C:/Users/sahil/AppData/Local/Python/pythoncore-3.14-64/python.exe cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001 --log-file logs/market_run.log
+
+7) Live LIMIT order
+C:/Users/sahil/AppData/Local/Python/pythoncore-3.14-64/python.exe cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 90000 --log-file logs/limit_run.log
